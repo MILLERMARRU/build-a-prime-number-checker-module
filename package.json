@@ -1,0 +1,19 @@
+{
+  "name": "prime-checker",
+  "version": "1.0.0",
+  "description": "Módulo de npm que verifica si un número es primo",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "prime",
+    "primo",
+    "math",
+    "number",
+    "freecodecamp"
+  ],
+  "author": "MILLERMARRU",
+  "license": "MIT"
+}
